@@ -31,6 +31,14 @@
         },
         "titleFemale": {
           "value": "faker.titleFemale"
+        },
+        "nameArray": {
+          "type": "array",
+          "minimum" : 1,
+          "maximum" : 10,
+          "items": {
+            "value": "faker.name"
+          }
         }
       }
     },
@@ -675,8 +683,7 @@
           },
           "fkConfig": {
             "source": "fakerFromDefinitions",
-            "key": "id",
-            "multiple": false
+            "key": "id"
           }
         }
       }     
